@@ -16,6 +16,7 @@ const Calculator = () => {
         try {
           // Evaluate the expression using Function constructor
           // This respects BODMAS/PEMDAS order of operations
+          // eslint-disable-next-line no-new-func
           const evaluatedResult = Function('"use strict"; return (' + input + ')')();
           setResult(evaluatedResult);
         } catch (e) {
